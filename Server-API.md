@@ -78,7 +78,7 @@ This checks whether the user's model is trained or not
 
 **/predictions -- {'uuid': The UUID of the user, 'num_docs': The number of documents to get predictions for} -- None**  
 This takes some number of documents (given by num_docs), makes predictions for them based on the user's currently trained model, and then passes back those documents with the expected labels and topics  
-`{'documents': an array of documents with necessary values}`
+`{'documents': an array of documents with necessary values}`  
 *The documents array key is just its position in the array. Its value is formatted as follows:*  
 `{'document': The document's text,`  
 `'doc_number': The document's number,`  
