@@ -13,12 +13,12 @@ Note: If METHOD is not given, you may assume it is GET
 
 Note: You may alter these to point to your own pages
 
-/ -- None -- None
-Serves the base page for the Metadata Map
+/ -- None -- None  
+Serves the base page for the Metadata Map  
 {}
 
-/end -- None -- None
-Serves the ending page for the Metadata Map
+/end -- None -- None  
+Serves the ending page for the Metadata Map  
 {}
 
 ## User Administration
