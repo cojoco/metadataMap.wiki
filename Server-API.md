@@ -58,8 +58,7 @@ This endpoint gets all necessary information for the user in case they refresh t
  `'uncertainty_y': Uncertainty in the predicted label (y-axis),`  
  `'labeled_docs': All previously labeled documents,`  
  `'predicted_docs': All previous documents served when predictions were requested}`  
-*'labeled_docs' and 'predicted_docs' are objects that have document numbers as their keys and information on those document numbers as those values. The format of the values is as follows:  
-Value Format:*  
+*'labeled_docs' and 'predicted_docs' are objects that have document numbers as their keys and information on those document numbers as those values. The format of the values is as follows:*  
 `{'x': Label of this document (x-axis),`  
  `'y': Label of this document (y-axis),`  
  `'text': Text of this document,`  
