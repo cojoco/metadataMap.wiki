@@ -68,8 +68,21 @@ Value Format:*
 
 ## Using the Model
 
-**/train**  
+**/train -- {'uuid': The UUID of the user} -- None**  
+This trains the user's model if there are enough documents labeled  
+`{}`
 
-**/istrained**  
+**/istrained -- {'uuid': The UUID of the user} -- None**  
+This checks whether the user's model is trained or not
+`{'trained': true if the model is trained, false otherwise}`
 
-**/predictions**  
+**/predictions -- {'uuid': The UUID of the user, 'num_docs': The number of documents to get predictions for} -- None**  
+This takes some number of documents (given by num_docs), makes predictions for them based on the user's currently trained model, and then passes back those documents with the expected labels and topics  
+`{'documents': an array of documents with necessary values}`
+*The documents array key is just its position in the array. Its value is formatted as follows:*  
+`{'document': The document's text,`  
+`'doc_number': The document's number,`  
+`'doc_title': The document's title,`  
+`'predicted_label_x': The document's predicted label (x-axis),`  
+`'predicted_label_y': The document's predicted label (y-axis),`  
+`'topics': The document's topic distribution (as an array of floats, one for each topic)}`
