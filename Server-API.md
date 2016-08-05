@@ -4,7 +4,7 @@ This page documents the calls you can make to the server. The format of the call
 
 URL [METHOD] -- Headers -- Body  
 Description  
-Response  
+Response ('{}' indicates an empty response, otherwise it is an object with the given keys and values)  
 Any other necessary information
 
 Note: If METHOD is not given, you may assume it is GET
