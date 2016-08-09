@@ -70,8 +70,8 @@ This endpoint gets all necessary information for the user in case they refresh t
 **/train -- {'uuid': The UUID of the user} -- None**  
 This trains the user's model if there are enough documents labeled  
 `{'trained': True if the model was trained, false otherwise,`  
- `'labeled_docs': All previously labeled documents,`  
- `'predicted_docs': All previously predicted documents}`  
+ `'labeled_docs': All previously labeled documents (included only if the model trained),`  
+ `'predicted_docs': All previously predicted documents (included only if the model trained)}`  
  *'labeled_docs' and 'predicted_docs' are objects that have document numbers as their keys and information on those document numbers as their values. The format of the values is as follows:*  
 `{'x': Label of this document (x-axis),`  
  `'y': Label of this document (y-axis),`  
