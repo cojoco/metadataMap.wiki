@@ -93,3 +93,9 @@ This takes some number of documents (given by num_docs), makes predictions for t
 `'predicted_label_x': The document's predicted label (x-axis),`  
 `'predicted_label_y': The document's predicted label (y-axis),`  
 `'topics': The document's topic distribution (as an array of floats, one for each topic)}`
+
+## Miscellaneous
+
+**/vocab -- None -- None**  
+This returns the vocabulary for the current dataset.  
+`{'vocab': list of all vocabulary words}`
